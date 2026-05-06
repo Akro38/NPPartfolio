@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Nikita Petkuns</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+
+        <a href="index.html" class="logo">
+            <span class="logo-mark">NP</span>
+            <span class="logo-text">Nikita Petkuns</span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="certificates.html" class="nav-link">Certificates</a>
+            <a href="skill.html" class="nav-link">Skills</a>
+            <a href="project.html" class="nav-link">Projects</a>
+            <a href="experience.html" class="nav-link">Experience</a>
+            <a href="contact.html" class="nav-link nav-contact active">Contact</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+    <section class="section">
+        <div class="container contact-layout">
+
+            <div class="contact-copy">
+                <p class="eyebrow">Contact</p>
+                <h2>Let’s build something together.</h2>
+                <p>
+                    Open to freelance projects, collaboration and junior opportunities.
+                    If you have an idea or need a developer — let’s talk.
+                </p>
+            </div>
+
+            <div class="contact-panel">
+
+                <div class="contact-links">
+                    <a href="mailto:npetkuns@gmail.com" target="_blank" rel="noopener noreferrer">
+                        <img src="icons.mail.png" alt="Email">
+                        <span>Email</span>
+                    </a>
+
+                    <a href="https://t.me/legion_np" target="_blank" rel="noopener noreferrer">
+                        <img src="icons.telegram.png" alt="Telegram">
+                        <span>Telegram</span>
+                    </a>
+
+                    <a href="https://github.com/akro38" target="_blank" rel="noopener noreferrer">
+                        <img src="icons.github.png" alt="GitHub">
+                        <span>GitHub</span>
+                    </a>
+                </div>
+
+                <div class="contact-options">
+                    <div class="contact-option">
+                        <div>
+                            <span>Email</span>
+                            <strong id="emailText">npetkuns@gmail.com</strong>
+                        </div>
+                        <button class="mini-copy" data-copy="emailText">Copy</button>
+                    </div>
+
+                    <div class="contact-option">
+                        <div>
+                            <span>Telegram</span>
+                            <strong id="tgText">@legion_np</strong>
+                        </div>
+                        <button class="mini-copy" data-copy="tgText">Copy</button>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <label>
+                        Name
+                        <input type="text" placeholder="Your name" required>
+                    </label>
+
+                    <label>
+                        Email
+                        <input type="email" placeholder="your@email.com" required>
+                    </label>
+
+                    <label class="full">
+                        Message
+                        <textarea id="messageInput" placeholder="Tell me about your project..." required></textarea>
+                    </label>
+
+                    <small id="charCount">0 / 300</small>
+
+                    <button type="submit" class="btn form-submit">
+                        Send message
+                    </button>
+                </form>
+
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<div class="toast" id="toast">Copied</div>
+
+<div id="footer-placeholder"></div>
+
+<script src="footer.js"></script>
+<script src="nav.js"></script>
+<script src="contact.js"></script>
+
+</body>
+</html>
